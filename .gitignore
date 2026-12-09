@@ -1,0 +1,10 @@
+# Сгенерированные RSS-ленты и временные файлы
+public/feed.xml
+sports-football.xml
+*.xml.tmp
+
+# Python и macOS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
